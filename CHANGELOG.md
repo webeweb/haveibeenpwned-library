@@ -1,6 +1,11 @@
 CHANGELOG
 =========
 
+### [4.8.0](https://github.com/webeweb/haveibeenpwned-library/tree/v4.8.0) (2026-09-11)
+
+- Update dependencies
+- Update Gitbuh actions configuration
+
 ### [4.7.0](https://github.com/webeweb/haveibeenpwned-library/tree/v4.7.0) (2025-09-26)
 
 - Improve code quality
